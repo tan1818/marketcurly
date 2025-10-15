@@ -1,0 +1,261 @@
+:root {
+  --main-purple: #5f0080;
+  --light-gray: #ddd;
+  --text-gray: #777;
+}
+
+body {
+  margin: 0;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 1행 */
+.top-nav {
+  background-color: #f7f7f7;
+  padding: 0.5rem 2rem;
+  font-size: 14px;
+}
+
+.top-nav .right-links {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+/* 2행 */
+.middle-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #eee;
+}
+
+.logo img {
+  height: 40px;
+  
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+}
+
+.tab {
+  padding: 5px 10px;
+  cursor: pointer;
+  color: var(--text-gray);
+  font-weight: bold;
+}
+
+.tab.active {
+  color: var(--main-purple);
+  border-bottom: 2px solid var(--main-purple);
+}
+
+.search-box {
+    display: flex;
+    width: 300px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 4px 0 0 4px;
+}
+
+.search-btn {
+  padding: 8px 12px;
+  background-color: var(--main-purple);
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.icons span {
+  margin-left: 15px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* 3행 */
+.bottom-nav {
+  display: flex;
+  align-items: center;
+  padding: 12px 2rem;
+  border-bottom: 1px solid #a177d9; /* 보라색 라인 */
+  background-color: #fff;
+}
+
+/* 햄버거 + 카테고리 */
+.category {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 16px;
+  color: #333;
+  flex-shrink: 0; /* 줄어들지 않게 */
+}
+
+.hamburger {
+  font-size: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: #333;
+}
+
+/* 메뉴들 */
+.menu-links {
+  display: flex;
+  flex-grow: 1;  /* 메뉴영역 넓게 늘리기 */
+  justify-content: space-around; /* 메뉴 사이 간격 균등 분배 */
+  margin: 0 2rem;
+}
+
+.menu-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 15px;
+  white-space: nowrap; /* 줄바꿈 방지 */
+}
+
+/* 배송 안내 버튼 */
+.delivery-info {
+  flex-shrink: 0; /* 줄어들지 않게 */
+}
+
+.delivery-info button {
+  background-color: #fff;
+  border: 1px solid #5f0080;
+  color: #5f0080;
+  padding: 6px 14px;
+  border-radius: 15px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* 배송 버튼 */
+.delivery-info button {
+  background-color: #fff;
+  border: 1px solid #5f0080;
+  color: #5f0080;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ✅ 슬라이더 스타일 */
+.main-slider {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.slider-container {
+  position: relative;
+  width: 1900px;
+  height: 500px;
+  overflow: hidden;
+}
+
+.slide {
+  display: none;
+  width: 100%;
+  height: 100%;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 첫 슬라이드 보이기 */
+.slide.active {
+  display: block;
+}
+
+/* 화살표 버튼 */
+.slider-container .prev,
+.slider-container .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.3);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  padding: 10px 15px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.slider-container .prev {
+  left: 20px;
+}
+
+.slider-container .next {
+  right: 20px;
+}
+/* Content Section Styles */
+.content-section {
+  display: flex;
+  justify-content: center; /* 화면 가운데 정렬 */
+  padding: 50px 20px;
+  background-color: #fff;
+}
+
+.content-container {
+  max-width: 1920px; /* 최대 너비 */
+  width: 100%;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.product-list {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto; /* 가로 스크롤 */
+  padding-bottom: 10px;
+}
+
+.product-card {
+  min-width: 200px;
+  max-width: 250px;
+  flex: 0 0 auto;
+  text-align: center;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  padding: 10px;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.product-card p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #333;
+}

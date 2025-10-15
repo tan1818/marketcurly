@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>마켓컬리 바이브 클론</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+</head>
+<body>
+
+  <!-- ✅ 헤더 시작 -->
+  <header class="header">
+
+    <!-- 1행: 회원가입 | 로그인 | 고객센터 -->
+    <div class="top-nav">
+      <div class="right-links">
+        <a href="#">회원가입</a>
+        <a href="#">로그인</a>
+        <a href="#">고객센터</a>
+      </div>
+    </div>
+
+    <!-- 2행: 로고 / 메뉴 / 검색 / 아이콘 -->
+    <div class="middle-nav">
+      <div class="logo">
+        <img src="https://res.kurly.com/images/marketkurly/logo/logo_x2.png" alt="컬리 로고" height="40">
+      </div>
+      <div class="tabs">
+        <span id="market-tab" class="tab active">마켓컬리</span>
+        <span id="beauty-tab" class="tab">뷰티컬리</span>
+      </div>
+      <div class="search-box">
+        <input type="text" placeholder="검색어를 입력하세요" />
+        <button class="search-btn">🔍</button>
+      </div>
+      <div class="icons">
+        <span>📍</span>
+        <span>❤️</span>
+        <span>🛒</span>
+      </div>
+    </div>
+
+    <!-- 3행: 카테고리 메뉴 -->
+    <div class="bottom-nav">
+    <div class="category">
+        <button class="hamburger">☰</button>
+        <span>카테고리</span>
+    </div>
+
+  <nav class="menu-links">
+    <a href="#">신상품</a>
+    <a href="#">베스트</a>
+    <a href="#">알뜰쇼핑</a>
+    <a href="#">특가/혜택</a>
+  </nav>
+
+  <div class="delivery-info">
+    <button>샛별·하루 배송안내</button>
+  </div>
+</div>
+
+  </header>
+  <section class="main-slider">
+  <div class="slider-container">
+    <!-- Slide 1 -->
+    <div class="slide active">
+      <img src="https://lego.kurly.com/event/2023/0911/join/coupon/pc_intro_251001.jpg" alt="과일 슬라이드1">
+    </div>
+    <!-- 화살표 -->
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </div>
+</section>
+<!-- Content Section -->
+<section class="content-section">
+  <div class="content-container">
+    <h2 class="section-title">오늘의 상품</h2>
+    <div class="product-list">
+      <div class="product-card">
+        <img src="https://product-image.kurly.com/hdims/resize/%5E%3E360x%3E468/cropcenter/360x468/quality/85/src/product/image/c4d41015-d188-4c68-b3e9-36968bf2110a.jpeg" alt="상품1">
+        <p>갈비탕</p>
+      </div>
+      <div class="product-card">
+        <img src="https://product-image.kurly.com/hdims/resize/%5E%3E360x%3E468/cropcenter/360x468/quality/85/src/product/image/6969f9b7-49ad-46ec-9b36-9e0cfcf4499f.jpg?v=0531" alt="상품2">
+        <p>유정란 20구</p>
+      </div>
+      <div class="product-card">
+        <img src="https://product-image.kurly.com/hdims/resize/%5E%3E360x%3E468/cropcenter/360x468/quality/85/src/product/image/78ebd69e-1cc6-482c-b056-70f5da3f0022.jpg" alt="상품3">
+        <p>양념불고기</p>
+      </div>
+      <div class="product-card">
+        <img src="https://img-cf.kurly.com/hdims/resize/%5E%3E360x%3E468/cropcenter/360x468/quality/85/src/shop/data/goods/1653035519444l0.jpeg?v=0418" alt="상품4">
+        <p>곰탕</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
